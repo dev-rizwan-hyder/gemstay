@@ -1,19 +1,19 @@
 <?php
 /**
- * Theme Functions
- * -------------------------
- * Property Website
- */
+* Theme Functions
+* -------------------------
+* Property Website
+*/
 
 require_once get_template_directory() . '/sentry-init.php';
 require_once get_template_directory() . '/class-wp-bootstrap-navwalker.php';
 
 /**
- * Register Menus
- */
+* Register Menus
+*/
 add_action('after_setup_theme', function () {
     register_nav_menus([
-        'top-menu' => __('Top Menu', 'nrc'),
+        'top-menu' => __('Top Menu', 'property-website'),
     ]);
 
     // Enable featured images
@@ -23,14 +23,14 @@ add_action('after_setup_theme', function () {
 });
 
 /**
- * Enqueue Styles and Scripts
- */
+* Enqueue Styles and Scripts
+*/
 add_action('wp_enqueue_scripts', function () {
     $uri = get_template_directory_uri();
     $dir = get_template_directory();
 
     /* =========================
-       ✅ STYLES
+     ✅ STYLES
     ========================== */
 
     // Bootstrap CSS
@@ -61,7 +61,7 @@ add_action('wp_enqueue_scripts', function () {
     $header_css_path = "$dir/assets/css/header.css";
     if (file_exists($header_css_path)) {
         wp_enqueue_style(
-            'nrc-header-style',
+            'property-header-style',
             "$uri/assets/css/header.css",
             ['bootstrap-css'],
             filemtime($header_css_path),
@@ -73,7 +73,7 @@ add_action('wp_enqueue_scripts', function () {
     $about_css_path = "$dir/assets/css/about.css";
     if (file_exists($about_css_path)) {
         wp_enqueue_style(
-            'nrc-about-style',
+            'property-website-about-style',
             "$uri/assets/css/about.css",
             ['bootstrap-css'],
             filemtime($about_css_path)
@@ -90,7 +90,7 @@ add_action('wp_enqueue_scripts', function () {
     );
 
     /* =========================
-       ✅ SCRIPTS
+     ✅ SCRIPTS
     ========================== */
 
     // Bootstrap JS (with Popper)
@@ -134,7 +134,7 @@ add_action('wp_enqueue_scripts', function () {
             true
     
     );
-   
+
 
 }
 });
