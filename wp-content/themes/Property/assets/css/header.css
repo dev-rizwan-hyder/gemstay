@@ -1,0 +1,266 @@
+/* === Navbar Styling === */
+.navbar {
+  transition: all 0.3s ease;
+  background: transparent;
+}
+.navbar-brand {
+  font-size: 32px;
+  font-weight: 800;
+  color: #fff !important;
+  padding-left: 80px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+.navbar.scrolled {
+  background: #000;
+  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(40px);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+.navbar.scrolled .navbar-brand {
+  color: #B88F44 !important;
+}
+.navbar-nav .nav-link {
+  color: #fff !important;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+.navbar-nav .nav-link:hover {
+  color: #B88F44 !important;
+}
+.navbar.scrolled .navbar-nav .nav-link {
+  color: #000 !important;
+}
+.navbar.scrolled .navbar-nav .nav-link:hover {
+  color: #B88F44 !important;
+}
+.navbar-nav { gap: 15px; }
+.navbar-toggler { border: none; }
+.navbar-toggler-icon { background-color: transparent; border: none; }
+
+/* ===== Client Dashboard Button ===== */
+.btn-client-dashboard {
+  position: absolute;
+  right: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.12);
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+.navbar.scrolled .btn-client-dashboard {
+  color: #000 !important;
+  border-color: rgba(0,0,0,0.2);
+  background: rgba(255,255,255,0.1);
+}
+
+/* === Offcanvas Menu === */
+.offcanvas {
+  background-color: rgba(255,255,255,0.6);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-right: 1px solid rgba(255,255,255,0.3);
+  transition: all 0.3s ease;
+  position: fixed !important;
+  top: 0 !important;
+  height: 100vh !important;
+  overflow-y: auto !important;
+  z-index: 1050 !important;
+}
+.offcanvas.scrolled {
+  background-color: rgba(0,0,0,0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-right: 1px solid rgba(0,0,0,0.3);
+}
+.offcanvas-body .nav-link {
+  color: #1F1709 !important;
+  font-size: 18px;
+  padding: 12px 15px;
+}
+.offcanvas.scrolled .offcanvas-body .nav-link {
+  color: #fff !important;
+}
+.offcanvas-body .nav-link:hover {
+  color: #B88F44 !important;
+}
+
+/* === Offcanvas Client Dashboard Button === */
+.offcanvas .btn-client-dashboard {
+  position: relative;
+  right: auto;
+  top: auto;
+  transform: none;
+  width: 100%;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* === Language Selector Styling === */
+.header-language-selector select,
+.header-language-selector .goog-te-combo {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #fff !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  font-size: 15px;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  outline: none;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  min-width: 130px;
+}
+.header-language-selector {
+  position: relative;
+}
+.header-language-selector::after {
+  
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 10px;
+  color: #fff;
+  pointer-events: none;
+}
+.header-language-selector select:hover,
+.header-language-selector .goog-te-combo:hover {
+  background: rgba(255, 255, 255, 0.12) !important;
+  border-color: rgba(255, 255, 255, 0.18) !important;
+}
+
+/* === Scroll Effect for Language Dropdown (Updated) === */
+.navbar.scrolled .header-language-selector select,
+.navbar.scrolled .header-language-selector .goog-te-combo,
+.navbar.scrolled .custom-lang-dropdown .selected-lang {
+  color: #000 !important;
+  border-color: rgba(0,0,0,0.2) !important;
+  background: rgba(255,255,255,0.1) !important;
+}
+.navbar.scrolled .header-language-selector::after,
+.navbar.scrolled .custom-lang-dropdown::after {
+  color: #000 !important;
+}
+.navbar.scrolled .custom-lang-dropdown .lang-option {
+  color: #000 !important;
+}
+.navbar.scrolled .custom-lang-dropdown .lang-option:hover {
+  background: rgba(0,0,0,0.1);
+  color: #B88F44 !important;
+}
+
+/* === Custom Dropdown === */
+.custom-lang-dropdown {
+  position: relative;
+  display: inline-block;
+  min-width: 160px;
+  color: #fff;
+  font-weight: 600;
+}
+.custom-lang-dropdown .selected-lang {
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  cursor: pointer;
+  user-select: none;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: all 0.3s ease;
+  font-size: 15px;
+}
+.custom-lang-dropdown .lang-options {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  display: none;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  z-index: 999;
+  transition: all 0.3s ease;
+  min-width: 160px;
+}
+.custom-lang-dropdown .lang-options.open { display: block; }
+.custom-lang-dropdown .lang-option {
+  padding: 8px 14px;
+  cursor: pointer;
+  color: #fff;
+  transition: background 0.2s ease, color 0.2s ease;
+  white-space: nowrap;
+}
+.custom-lang-dropdown .lang-option:hover {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
+.custom-lang-dropdown::after {
+  content: "▼";
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 10px;
+  color: #fff;
+  pointer-events: none;
+}
+
+/* === Blur Effect for Language Dropdown inside Offcanvas === */
+.offcanvas .header-language-selector .custom-lang-dropdown,
+.offcanvas .header-language-selector select,
+.offcanvas .header-language-selector .goog-te-combo {
+  background: rgba(255, 255, 255, 0.2) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #000 !important;
+}
+.offcanvas .custom-lang-dropdown .lang-options {
+  background: transparent !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+.offcanvas .custom-lang-dropdown .lang-option:hover {
+  background:transparent !important;
+  color: #B88F44 !important;
+}
+
+/* ✅ Remove dropdown arrow inside offcanvas */
+.offcanvas .custom-lang-dropdown::after {
+  display: none !important;
+}
+
+
+/* Responsive */
+@media (max-width: 991px) {
+  .btn-client-dashboard { display: none; }
+  .offcanvas .btn-client-dashboard { display: block; }
+  .offcanvas .header-language-selector {
+    width: 100%;
+    text-align: left;
+    margin-top: 10px;
+    padding-left: 15px;
+  }
+}
